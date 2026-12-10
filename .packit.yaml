@@ -1,7 +1,7 @@
 # See the documentation for more information:
 # https://packit.dev/docs/configuration/
 
-packit_instances: ["prod", "stg"]
+packit_instances: ["prod"]
 specfile_path: orcasayshelloworld.spec
 
 files_to_sync:
